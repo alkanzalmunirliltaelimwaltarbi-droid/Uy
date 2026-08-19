@@ -1,0 +1,1 @@
+يجب نشر محتويات هذه الحزمة على HTTPS مثل GitHub Pages. لا يمكن تثبيت PWA من file://. بعد النشر افتح الرابط في Chrome Android، انتظر تحميل الصفحة، ثم اختر Install app / تثبيت التطبيق أو Add to Home screen. سيعمل بعد ذلك بوضع Standalone دون واجهة Chrome.
